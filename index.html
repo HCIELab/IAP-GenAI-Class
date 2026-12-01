@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ride the Next Wave · MIT IAP 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Roboto:wght@400;500&display=swap">
+<style>
+  /* One quiet column in the HCIE lab style: title, three short lines, then the practical facts. General information only. */
+  :root {
+    --bg: #ffffff;
+    --fg: #333333;
+    --muted: #777777;
+    --rule: #e5e5e5;
+    --accent: #e74c3c;
+    --hover: #ed8000;
+    --font-head: "Lato", "Helvetica Neue", Arial, sans-serif;
+    --font-body: "Roboto", "Helvetica Neue", Arial, sans-serif;
+    color-scheme: light;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 16px; line-height: 1.55; }
+  .wrap {
+    max-width: 860px; margin: 0 auto;
+    padding-block: 56px 64px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    display: grid; gap: 40px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover, a:focus-visible { color: var(--hover); }
+  a:focus-visible { outline: 2px solid var(--hover); outline-offset: 2px; }
+
+  header { display: grid; gap: 10px; }
+  .eyebrow { font-family: var(--font-head); font-weight: 700; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+  h1 { font-family: var(--font-head); font-weight: 900; font-size: clamp(40px, 7vw, 64px); line-height: 1.05; margin: 0; text-wrap: balance; }
+  .lede { font-size: 20px; color: var(--muted); max-width: 42ch; margin: 0; }
+
+  .points { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  .points li { border-top: 2px solid var(--accent); padding-top: 12px; font-family: var(--font-head); font-weight: 700; font-size: 18px; line-height: 1.35; min-width: 0; }
+
+  .facts { margin: 0; border-top: 1px solid var(--rule); }
+  .facts div { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 16px; padding-block: 14px; border-bottom: 1px solid var(--rule); }
+  .facts dt { font-family: var(--font-head); font-weight: 700; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+  .facts dd { margin: 0; min-width: 0; }
+
+  footer { font-size: 14px; color: var(--muted); }
+  footer p { margin: 0; }
+
+  @media (max-width: 700px) {
+    .wrap { padding-block: 36px 48px; gap: 32px; }
+    .points { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+    .facts div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+    .lede { font-size: 18px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">MIT IAP 2027 · HCI Engineering Group</div>
+    <h1>Ride the Next Wave</h1>
+    <p class="lede">GenAI tools for hardware HCI research, hands-on.</p>
+  </header>
+
+  <ul class="points">
+    <li>Explore 40 years of research on interactive hardware with GenAI tools</li>
+    <li>Use them to find and test a research idea of your own</li>
+    <li>Find out whether hardware HCI research is for you</li>
+  </ul>
+
+  <dl class="facts">
+    <div><dt>When</dt><dd>Three 2-hour sessions: Thu Jan 14, Tue Jan 19 and Thu Jan 21, 2027. Time to be announced.</dd></div>
+    <div><dt>Where</dt><dd>MIT, room 32-211</dd></div>
+    <div><dt>Who</dt><dd>Up to 10 participants. No research or programming experience needed. Bring a laptop.</dd></div>
+    <div><dt>Sign up</dt><dd>Sign-up link coming soon.</dd></div>
+  </dl>
+
+  <footer>
+    <p>Yunyi Zhu and Prof. Stefanie Mueller, <a href="https://hcie.csail.mit.edu/">HCI Engineering Group</a>, MIT CSAIL</p>
+  </footer>
+</div>
+</body>
+</html>
